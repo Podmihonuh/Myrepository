@@ -10,7 +10,6 @@
 - [BashCLI](/MarkdownAndBash/BashCLI.md)
 - [BashScripting](/BashScripting.md)
 - [Git](/MarkdownAndBash/Git.md)
-- [BashScriptingSamostoyalka](/Samostoyal/README.md)
 
 ### Web-sites
 - [MaSite](https://podmihonuh.github.io/MaSite/) - [Repository on GitHub](https://github.com/Podmihonuh/MaSite)
@@ -30,3 +29,4 @@
 ## Лабораторные работы
 
 - [DoskerLocalHost](https://github.com/Podmihonuh/Dosker)
+- [BashScriptingSamostoyalka](/Samostoyal/README.md)
