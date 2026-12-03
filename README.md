@@ -28,6 +28,5 @@
 
 ## Лабораторные работы
 
-- [DoskerLocalHost](https://github.com/Podmihonuh/Dosker)
+- [DoskerLABS](https://github.com/Podmihonuh/Dosker)
 - [BashScriptingSamostoyalka](/Samostoyal/README.md)
-- [DOOM-Slayer-LAB](/DoomSlayersGame/README.md)
