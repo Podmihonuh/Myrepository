@@ -30,3 +30,4 @@
 
 - [DoskerLocalHost](https://github.com/Podmihonuh/Dosker)
 - [BashScriptingSamostoyalka](/Samostoyal/README.md)
+- [DOOM-Slayer-LAB](/Myrepository/DoomSlayersGame/README.md)
