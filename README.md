@@ -10,6 +10,8 @@
 - [BashCLI](/MarkdownAndBash/BashCLI.md)
 - [BashScripting](/BashScripting.md)
 - [Git](/MarkdownAndBash/Git.md)
+- [Docker](./Dosker.md)
+- [MyGame](https://github.com/Podmihonuh/ApiCraft)
 
 ### Web-sites
 - [MaSite](https://podmihonuh.github.io/MaSite/) - [Repository on GitHub](https://github.com/Podmihonuh/MaSite)
@@ -21,10 +23,6 @@
 
 - [Teamwork-Website](https://devisush.github.io/team-work/)
 - [Teamwork-Website-Repository](https://github.com/Devisush/team-work)
-
-### Docker
-
-- [Docker](./Dosker.md)
 
 ## Лабораторные работы
 
