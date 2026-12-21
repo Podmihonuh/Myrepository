@@ -11,6 +11,7 @@
 - [BashScripting](/BashScripting.md)
 - [Git](/MarkdownAndBash/Git.md)
 - [Docker](./Dosker.md)
+- [BashScriptingSamostoyalka](/Samostoyal/README.md)
 - [MyGame](https://github.com/Podmihonuh/ApiCraft)
 
 ### Web-sites
@@ -27,4 +28,4 @@
 ## Лабораторные работы
 
 - [DoskerLABS](https://github.com/Podmihonuh/Dosker)
-- [BashScriptingSamostoyalka](/Samostoyal/README.md)
+- [DoskerLABS2](https://github.com/Podmihonuh/DockerLabs2)
